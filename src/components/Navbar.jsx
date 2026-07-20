@@ -5,7 +5,7 @@ const Navbar = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     const navItems = [
-        {name: 'Tentang Kami', href: '#'},
+        {name: 'Tentang Kami', href: '#tentangkami'},
         {name: 'Program', href: '#'},
         {name: 'Kegiatan', href: '#'},
         {name: 'Biaya', href: '#'},
@@ -13,7 +13,7 @@ const Navbar = () => {
     ];
 
   return (
-    <nav className="fixed w-full z-50 bg-white/50 backdrop-blur-sm shadow-md">
+    <nav className="fixed w-full z-50 bg-[#2CD889] shadow-md">
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-1">
             <div className="flex justify-between items-center h-16">
                 {/* Logo */}
@@ -21,8 +21,8 @@ const Navbar = () => {
                 className="flex items-center"
                 data-aos='fade-right'
                 data-aos-delay='200'>
-                    <img src={logo} alt="Logo Paud Usnia" className="w-10 h-10 object-contain"/>
-                    <span className="ml-2 text-xl lg:text-xl font-sf-display font-bold text-[#202D64]">
+                    <img src={logo} alt="Logo Paud Usnia" className="w-12 h-12 object-contain"/>
+                    <span className="ml-2 text-xl lg:text-2xl font-sf-display font-bold text-white">
                         PAUD USNIA
                     </span>
                 </div>
@@ -31,7 +31,7 @@ const Navbar = () => {
                         <a 
                         key={item.name}
                         href={item.href}
-                        className="text-slate-700 hover:text-[#202D64] font-sf-text text-base font-medium
+                        className="text-white hover:text-[#202D64] font-sf-text text-lg font-medium
                         transition-colors duration-200"
                         data-aos='fade-down'
                         data-aos-delay={300 + (index * 50)}>

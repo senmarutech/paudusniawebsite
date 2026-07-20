@@ -14,7 +14,7 @@ const Hero = () => {
     bg-yellow-200 overflow-hidden pt-16 md:pt-4" id="home">
         {/* Love icon */}
         <motion.div 
-            animate={{ y: [0, -10, 0] }}
+            animate={{ y: [0, -20, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
             className="absolute right-45 top-45 z-0 w-16 h-16 pointer-events-none"
         >
@@ -26,8 +26,8 @@ const Hero = () => {
         </motion.div>
         {/* security icon */}
         <motion.div 
-            animate={{ y: [0, 10, 0] }}
-            transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+            animate={{ y: [0, 15, 0] }}
+            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
             className="absolute right-140 top-85 z-0 w-16 h-16 pointer-events-none"
         >
             <img 
@@ -56,8 +56,8 @@ const Hero = () => {
                 className="w-full h-full object-contain opacity-70" 
             />
         </div>
-        {/* Round 1 kanan bawah */}
-        <div className="absolute right-0 -bottom-20 z-0 w-32 h-32 md:w-52 md:h-52 pointer-events-none">
+        {/* Round 2 kanan bawah */}
+        <div className="absolute -right-22 bottom-0 z-0 w-32 h-32 md:w-52 md:h-52 pointer-events-none">
             <img 
                 src={roundIcon} 
                 alt="Dekorasi Background" 
@@ -83,13 +83,11 @@ const Hero = () => {
                     </p>
                 </div>
                 {/* Button */}
-                <div className="flex items-center gap-4 pt-4 flex-col sm:flex-row w-full sm:w-max 
+                <div className="flex items-center pt-4
                 justify-center lg:justify-start"
                      data-aos="fade-up"
                      data-aos-delay="300">
-                    <a href='https://wa.me' 
-                       target='_blank' 
-                       rel="noopener noreferrer" 
+                    <a href="#tentangkami"
                        className="px-3.5 py-2 rounded-xl relative group w-full sm:w-max flex 
                        justify-center overflow-hidden bg-[#202D64] transition-all duration-300">
                         <span className="relative flex items-center font-sf-display justify-center 
